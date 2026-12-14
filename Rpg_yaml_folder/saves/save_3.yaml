@@ -1,0 +1,17 @@
+attack: 5
+attack_base: 5
+defence: 8
+defence_base: 8
+energy: 0
+exp: 75
+gold: 40
+heals: 3
+hp: 70
+level: 2
+magic: 25
+max_hp: 70
+player_type: Warlock
+skills:
+- Fireball
+- Eldritch Blast
+smite_timer: 0

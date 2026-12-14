@@ -1,0 +1,18 @@
+attack: 80
+attack_base: 80
+defence: 11
+defence_base: 11
+energy: 4
+exp: 330
+gold: 60
+heals: 6
+hp: 293
+level: 7
+location: dungeon
+magic: 40
+max_hp: 300
+max_mana: 4
+player_type: Warrior
+skills:
+- X Slash
+smite_timer: 0

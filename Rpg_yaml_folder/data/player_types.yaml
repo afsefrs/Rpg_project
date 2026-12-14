@@ -1,0 +1,72 @@
+Wizard:
+    name: "Wizard"
+    skills: ["Fireball", "Heal prayer"]
+    max_hp: 70
+    attack: 9
+    defence: 8
+    magic: 20
+    max_mana: 
+    location: "forest"
+Warrior:
+    name: "Warrior"
+    skills: ["X Slash"]
+    max_hp: 100
+    attack: 20
+    defence: 10
+    magic: 10
+    max_mana: 4
+    location: "forest"
+Paliden:
+    name: "Paliden"
+    skills: ["Smite", "Heal prayer"]
+    max_hp: 100
+    attack: 20
+    defence: 12
+    magic: 10
+    max_mana: 5
+    location: "forest"
+Cleric:
+    name: "Cleric"
+    skills: [ "Heal prayer", "Greater heal", "Holy Fire"]
+    max_hp: 75
+    attack: 12
+    defence: 9
+    magic: 15
+    max_mana: 7
+    location: "forest"
+Ice_Mage: 
+    name: "Ice_Mage"
+    skills: [ "Heal prayer", "Ice Shock", "SnowGrave"]
+    max_hp: 75
+    attack: 10
+    defence: 8
+    magic: 20
+    max_mana: 20
+    location: "forest"
+Monk:
+    name: "Monk"
+    skills: ["X Slash", "Heal prayer"]
+    max_hp: 90
+    attack: 20
+    defence: 14
+    magic: 15
+    max_mana: 4
+    location: "forest"
+Druid:
+    name: "Druid"
+    skills: [ "Heal prayer", "Greater heal", "Holy Fire", "Summon Companion"]
+    max_hp: 80
+    attack: 10
+    defence: 9
+    magic: 17
+    max_mana: 10
+    location: "forest"
+Warlock:
+    name: "Warlock"
+    skills: ["Fireball", "Eldritch Blast"]
+    max_hp: 70
+    attack: 5
+    defence: 8
+    max_mana: 3
+    magic: 25
+    location: "forest"

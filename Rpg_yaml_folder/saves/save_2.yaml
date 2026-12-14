@@ -1,0 +1,18 @@
+attack: 12
+attack_base: 12
+defence: 9
+defence_base: 9
+energy: 4
+exp: 25
+gold: 20
+heals: 3
+hp: 75
+level: 1
+magic: 15
+max_hp: 75
+player_type: Cleric
+skills:
+- Heal prayer
+- Greater heal
+- Holy Fire
+smite_timer: 0

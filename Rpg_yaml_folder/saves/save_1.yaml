@@ -1,0 +1,19 @@
+attack: 60
+attack_base: 60
+defence: 17
+defence_base: 17
+energy: 5
+exp: 215
+gold: 60
+heals: 3
+hp: 200
+level: 5
+location: dungeon
+magic: 30
+max_hp: 200
+max_mana: 5
+player_type: Paliden
+skills:
+- Smite
+- Heal prayer
+smite_timer: 0
